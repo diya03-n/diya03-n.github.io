@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<title>Diya Mandal | Software developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Limelight&family=Special+Elite&display=swap");
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:300 17px/1.6 Poppins,sans-serif;color:#333;background:#fff}
+h1,h2,h3,.logo{font-family:Raleway,sans-serif;color:#17252a;line-height:1.2}
+h1{font-size:clamp(2.6rem,6vw,4.4rem)}h2{font-size:2.2rem;margin-bottom:24px}h3{font-size:1.25rem}
+strong{font-weight:500}a{color:#14776b}img{max-width:100%;height:auto}
+nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #e4efed;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 6%}
+nav a{text-decoration:none;margin-right:16px}.logo{font-size:1.4rem}
+section{padding:72px max(6%,calc((100% - 1100px)/2))}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.tint{background:#f1f9f7}
+.button{display:inline-block;background:#14776b;color:#fff;border:2px solid #14776b;border-radius:30px;padding:9px 22px;font:500 1rem Poppins,sans-serif;text-decoration:none;cursor:pointer;margin:16px 8px 0 0}
+.ghost{background:#fff;color:#14776b}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.card{background:#fff;border:1px solid #cfe5e1;border-radius:14px;padding:24px}
+ul{padding-left:20px}li{margin:4px 0}
+#contact{background:#101116;color:#eee}#contact h2{color:#fff}#contact a{color:#6fdccd}
+label{display:block;margin-bottom:12px}
+input,textarea{display:block;width:100%;font:inherit;padding:9px 12px;border-radius:8px;border:1px solid #888}
+.trap{display:none}:focus-visible{outline:3px solid #34b7a7;outline-offset:2px}
+footer{text-align:center;padding:24px;font-size:.95rem}footer a{margin:0 10px}
+@media(max-width:760px){.split{grid-template-columns:1fr}section{padding-top:48px;padding-bottom:48px}}
+.logo img{width:36px;height:36px;border-radius:50%;vertical-align:middle;margin-right:10px}
+.card{transition:transform .25s}.card:hover{transform:translateY(-5px)}
+.photo{display:block;width:100%;height:260px;object-fit:contain;background:#f1f9f7;border-radius:8px;margin-bottom:12px}
+.info{list-style:none;padding:0}.info i{width:30px}
+.social a{display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid currentColor;border-radius:50%;margin:8px 5px;font-size:1.3rem;transition:transform .25s}.social a:hover{transform:translateY(-4px)}
+.stack{margin-bottom:22px}
+.timelines{align-items:start}
+.timeline{list-style:none;padding:0;border-left:2px solid #34b7a7;margin-left:9px}
+.timeline li{position:relative;padding:0 0 26px 24px;margin:0}
+.timeline li::before{content:"";position:absolute;left:-10px;top:3px;width:18px;height:18px;border:2px solid #34b7a7;border-radius:50%;background:#fff}
+.timeline h3{font-weight:700;font-size:1.1rem;text-transform:uppercase;color:#666}
+.timeline .date{font-weight:500;color:#222;padding:6px 0 6px 16px}
+#skills{text-align:center}
+.icons{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;list-style:none;padding:0}
+.icons li{width:104px;padding:14px 6px;margin:0;background:#fff;border-radius:14px;transition:.25s}
+.icons li img,.icons li i{display:block;width:56px;height:56px;margin:0 auto 6px;filter:grayscale(1);transition:.25s}
+.icons li i{font-size:50px;line-height:56px;color:#1d7a46}
+.icons li:hover{background:#14776b;color:#fff;transform:translateY(-6px)}
+.icons li:hover img,.icons li:hover i{filter:none}.icons li:hover i{color:#fff}
+@media(hover:none){.icons li img,.icons li i{filter:none}}
+.cards{align-items:start}
+.project summary{cursor:pointer;list-style:none}.project summary::-webkit-details-marker{display:none}
+.project summary img{display:block;width:100%;border-radius:8px;margin-bottom:12px;transition:.3s}
+.project summary:hover img{transform:scale(1.04);filter:brightness(1.2) saturate(1.3)}
+.project summary span{color:#14776b}.project[open] summary{margin-bottom:12px}
+
+/* Old movie theme */
+body{background:#14110d;color:#efe3c6;font-family:'Special Elite',serif}
+h1,h2,h3,.logo{font-family:Limelight,serif;color:#f2c96d}
+a,.project summary span{color:#f2c96d}
+nav,.tint,.card,.icons li{background:#211c15;border-color:#6b5a38}
+.timeline h3,.timeline .date{color:#efe3c6}.timeline{border-color:#c99a3e}.timeline li::before{background:#14110d;border-color:#c99a3e}
+.button{background:#9b2226;border-color:#f2c96d;color:#fff;border-radius:4px}.ghost{background:transparent;color:#f2c96d}
+.icons li:hover{background:#9b2226}
+#contact{background:#0a0806}input,textarea{background:#efe3c6;color:#14110d}
+section:not(#home){border-top:18px solid #000;border-image:repeating-linear-gradient(90deg,#000 0 14px,#efe3c6 14px 24px,#000 24px 34px) 18 0 0 0}
+.photo,#home img,.project summary img{filter:sepia(.8);transition:.4s;background:transparent}
+.photo:hover,#home img:hover,.project summary:hover img{filter:none}
+body.colour .photo,body.colour #home img,body.colour .project img{filter:none}
+#bar{position:fixed;top:0;left:0;height:4px;background:#f2c96d;z-index:9;width:0}
+.fab{position:fixed;right:16px;bottom:16px;z-index:5;display:flex;gap:8px}.fab button{margin:0}
+dialog{margin:auto;background:#000;color:#efe3c6;border:3px solid #c99a3e;padding:12px;max-width:92vw;text-align:center}
+dialog img{display:block;max-height:78vh;max-width:100%}dialog::backdrop{background:#000d}
+#intro{position:fixed;inset:0;z-index:20;background:#14110d;display:grid;place-content:center;text-align:center;cursor:pointer}
+#intro b{font:8rem Limelight,serif;color:#efe3c6;border:6px double #efe3c6;border-radius:50%;width:220px;height:220px;display:grid;place-items:center;margin:0 auto 16px}
+#intro[hidden]{display:none}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Old movie theme: delete this block to return to the previous look */
+body{font-family:'Courier Prime',monospace;font-weight:400;background:#e9dcbc;color:#2b2117}
+h1,h2,h3,.logo{font-family:Limelight,serif;font-weight:400;color:#2b2117}
+.timeline h3,.card h3{font-weight:400;color:#2b2117}
+h2{text-align:center}
+a,.project summary span{color:#7a1f1a}
+nav{background:#15100b;border-bottom:4px double #c9a86a}nav a,nav .logo{color:#f1e4c3}
+.tint{background:#dccca4}
+section{position:relative}
+section+section{padding-top:96px}
+section+section::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;background:#15100b repeating-linear-gradient(90deg,transparent 0 10px,#e9dcbc 10px 24px,transparent 24px 34px) 0 8px/34px 12px repeat-x}
+#home{background:#15100b;color:#f1e4c3;box-shadow:inset 0 0 0 10px #15100b,inset 0 0 0 12px #c9a86a}
+#home h1,#home h3{color:#f1e4c3}
+.card,.icons li,form{background:#f4ead0;border:3px double #5b4630;border-radius:2px;color:#2b2117}
+form{padding:24px}
+.button{background:#7a1f1a;border-color:#c9a86a;color:#f9efd6;border-radius:2px;font-family:'Courier Prime',monospace;font-weight:700}
+.ghost{background:transparent;color:#f1e4c3}
+.icons li:hover{background:#7a1f1a;color:#f9efd6}
+.timeline{border-color:#5b4630}.timeline li::before{border-color:#5b4630;background:#e9dcbc}
+.timeline .date{color:#7a1f1a}
+#contact{background:#15100b;color:#f1e4c3}#contact h2,#contact a{color:#f1e4c3}
+#contact form,#contact form label{color:#2b2117}
+footer{background:#15100b;color:#f1e4c3}footer a{color:#f1e4c3}
+section img:not([src*="skillicons"]),.photo{filter:sepia(.85) contrast(1.1);transition:filter .6s}
+section img:not([src*="skillicons"]):hover,.card:hover .photo,.project summary:hover img{filter:none}
+.photo{background:#15100b}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.13;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .5s steps(3) infinite}
+@keyframes grain{33%{background-position:40px 70px}66%{background-position:-60px 20px}}
+@media(prefers-reduced-motion:reduce){body::after{animation:none}}
+</style>
+<style>
+/* Phone layout and extras */
+html,body{overflow-x:hidden}img{max-width:100%;height:auto}a{overflow-wrap:anywhere}
+.cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.photo{height:260px}
+h1{font-size:clamp(2.3rem,9vw,4.5rem)}h2{font-size:clamp(1.7rem,7vw,2.4rem)}
+.marquee{display:inline-block;font-family:Limelight,serif;font-size:clamp(1.1rem,5vw,1.8rem);color:#ffd978;padding:14px 18px;border:6px dotted #ffd978;text-shadow:0 0 12px #ffb300;animation:bulbs 1.2s steps(2) infinite}
+@keyframes bulbs{50%{border-color:#7a5a1e}}
+#home{background-image:radial-gradient(circle at var(--x,70%) var(--y,30%),#ffe9a838,transparent 320px)}
+.reveal{opacity:0;transform:translateY(30px)}.reveal,.shown{transition:opacity .7s,transform .7s}.shown{opacity:1;transform:none}
+#menu{display:none;font-size:1.6rem;background:none;border:1px solid #c9a86a;color:#f1e4c3;padding:2px 12px;cursor:pointer}
+@media(max-width:860px){
+ nav{align-items:center;padding:10px 5%}#menu{display:block}
+ #links{display:none;width:100%}#links.open{display:grid}#links a{padding:11px 0;border-top:1px solid #5b4630}
+ .split{grid-template-columns:minmax(0,1fr)}
+ section{padding-left:5%;padding-right:5%}
+ #home{text-align:center}#home img{order:-1;max-width:min(320px,85%);margin:auto}
+ .button{display:block;width:100%;text-align:center;margin:0 0 10px}
+ .fab{right:10px;bottom:10px}.fab .button{width:auto;display:inline-block;margin:0;padding:8px 12px}
+ .icons{gap:10px}.icons li{width:calc(33.33% - 8px)}
+ input,textarea{font-size:16px}footer{padding-bottom:80px}
+}
+@media(prefers-reduced-motion:reduce){.marquee{animation:none}}
+</style>
+<style>
+/* Motion extras */
+.ticker{overflow:hidden;background:#7a1f1a;color:#f9efd6;white-space:nowrap;padding:10px 0;border-block:3px double #c9a86a}
+.ticker div{display:inline-block;animation:roll 22s linear infinite}.ticker:hover div{animation-play-state:paused}
+@keyframes roll{to{transform:translateX(-50%)}}
+.reel{display:inline-block;font-size:2.4rem;margin:0 10px;animation:spin 4s linear infinite;color:#ffd978}
+@keyframes spin{to{transform:rotate(360deg)}}
+#home img{animation:float 4s ease-in-out infinite}@keyframes float{50%{translate:0 -12px}}
+.card.shown:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 14px 24px #0005}
+h2::after{content:"";display:block;width:70px;height:4px;margin:8px auto 0;background:#7a1f1a;transition:width .4s}
+h2:hover::after{width:170px}
+.button:hover,.social a:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 0 16px #ffb300aa}
+.button{transition:.25s}
+@media(prefers-reduced-motion:reduce){.ticker div,.reel,#home img{animation:none}.ticker{white-space:normal}}
+#intro{overflow:hidden;background:radial-gradient(circle,#3a2b16,#000 70%)}
+#intro #prop{font-size:5rem;min-height:1.6em}
+#intro #count{display:grid;place-items:center;margin:0 auto 20px;font-family:Limelight,serif;color:#f2c96d;border:0;animation:zoom .7s ease-out}
+#intro #count.number{width:220px;height:220px;font-size:8rem;border-radius:50%;border:8px double #f2c96d}
+#intro #count.words{width:auto;height:auto;border-radius:0;padding:0 16px;font-size:clamp(2.4rem,9vw,6rem)}
+@keyframes zoom{from{transform:scale(2.5);opacity:0}}
+.star{position:fixed;bottom:-40px;font-size:1.7rem;color:#c98a00;-webkit-text-stroke:1px #3b2a10;text-shadow:0 0 8px #ffd35a;pointer-events:none;z-index:3;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-110vh) rotate(360deg)}}
+#board{width:min(520px,90vw);height:auto;margin:0 auto 16px;overflow:visible}
+#board .word{font:30px Limelight,serif;fill:#f1e4c3;text-anchor:middle;transition:opacity .3s}
+#board .arm{transform-origin:12px 60px;transform:rotate(-22deg)}
+#board.clap .arm{animation:snap .5s ease-in forwards}@keyframes snap{to{transform:rotate(0)}}
+#board.clap{animation:shake .25s .5s}@keyframes shake{50%{transform:translateY(8px) scale(1.03)}}
+#intro #count:empty{display:none}
+/* Floating cards */
+@media(prefers-reduced-motion:no-preference){
+#projects .card,#activities .card{animation:hovering 3.6s ease-in-out infinite}
+#projects .card:nth-child(3n+2),#activities .card:nth-child(3n+2){animation-delay:-1.2s}
+#projects .card:nth-child(3n),#activities .card:nth-child(3n){animation-delay:-2.4s}
+#projects .card:hover,#activities .card:hover,#projects .card[open]{animation-play-state:paused}
+}
+@keyframes hovering{50%{translate:0 -14px;box-shadow:0 22px 24px -10px #0006}}
+.icons li i.fa-robot{color:#7a1f1a}.icons li:hover i.fa-robot{color:#fff}
+#projects .card,#activities .card{animation:drift 4s ease-in-out infinite}
+#projects .card:nth-child(even),#activities .card:nth-child(even){animation-delay:-2s}
+@keyframes drift{50%{translate:0 -14px}}
+#projects .card:hover,#projects .card[open],#activities .card:hover{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){#projects .card,#activities .card{animation:none}}
+.icons li i.fa-robot{color:#7a1f1a}.icons li:hover i.fa-robot{color:#fff}
+#projects .card,#activities .card{animation:hover-float 4s ease-in-out infinite}
+#projects .card:nth-child(even),#activities .card:nth-child(even){animation-delay:-2s}
+#projects .card:hover,#activities .card:hover,#projects .card[open]{animation-play-state:paused}
+@keyframes hover-float{50%{translate:0 -12px}}
+@media(prefers-reduced-motion:reduce){#projects .card,#activities .card{animation:none}}
+</style>
+</head>
+<body>
+<div id="intro" hidden><svg id="board" viewBox="0 0 400 280" role="img" aria-label="Lights, camera, action">
+<rect x="12" y="96" width="376" height="176" fill="#0b0b0b" stroke="#f1e4c3" stroke-width="3"/>
+<path d="M24 154H376M24 202H376M24 250H376" stroke="#777" stroke-width="2"/>
+<rect x="12" y="60" width="376" height="36" fill="#0b0b0b"/><path d="M70 60h34l-20 36h-34z" fill="#fff"/><path d="M138 60h34l-20 36h-34z" fill="#fff"/><path d="M206 60h34l-20 36h-34z" fill="#fff"/><path d="M274 60h34l-20 36h-34z" fill="#fff"/><path d="M342 60h34l-20 36h-34z" fill="#fff"/>
+<g class="arm"><rect x="12" y="24" width="376" height="36" fill="#0b0b0b" stroke="#f1e4c3" stroke-width="2"/><path d="M70 24h34l-20 36h-34z" fill="#fff"/><path d="M138 24h34l-20 36h-34z" fill="#fff"/><path d="M206 24h34l-20 36h-34z" fill="#fff"/><path d="M274 24h34l-20 36h-34z" fill="#fff"/><path d="M342 24h34l-20 36h-34z" fill="#fff"/><circle cx="30" cy="42" r="8" fill="#fff"/></g>
+<text class="word" x="200" y="138">LIGHTS</text><text class="word" x="200" y="186">CAMERA</text><text class="word" x="200" y="234">ACTION!</text></svg><b id="count" aria-live="polite">3</b><small>Tap to skip</small></div>
+<div id="bar"></div>
+<nav><a class="logo" href="#home"><img src="assets/logo.jpg" alt="">Diya Mandal</a><button id="menu" type="button" aria-label="Menu" aria-expanded="false">☰</button><div id="links"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#activities">Activities</a><a href="#contact">Contact</a></div></nav>
+
+<section id="home" class="split">
+<div><span class="reel" aria-hidden="true">✺</span><p class="marquee">★ Where Code Meets Art ★</p><h1>Diya Mandal</h1>
+<h3>I’m a <span id="role">Java Developer</span></h3>
+<p>Welcome to my portfolio! I am a passionate software developer with a flair for creativity and innovation. Explore my work, skills, and experiences that showcase my journey in the world of technology.</p>
+<a class="button" href="#contact">Contact me</a><a class="button ghost" href="Diya-Mandal-Resume.pdf" download>Download résumé</a></div>
+<img src="diya-office.gif" width="647" height="656" alt="Cartoon of Diya working on a laptop at her desk">
+</section>
+
+<div class="ticker"><div><span>★ Artist ★ Creative Soul ★ Diva  ★ Leadership ★ Nature Lover ★ Enjoy Learning New Things ★ Technology Driven </span>
+<span aria-hidden="true">★ Artist ★ Creative Soul ★ Diva  ★ Leadership ★ Nature Lover ★ Enjoy Learning New Things ★ Technology Driven </span></div></div>
+
+<section id="skills" class="tint"><h2>Skills</h2>
+<ul class="icons"><li><img src="https://skillicons.dev/icons?i=java" alt="" width="56" height="56"><span>Java</span></li><li><img src="https://skillicons.dev/icons?i=c" alt="" width="56" height="56"><span>C</span></li><li><img src="https://skillicons.dev/icons?i=cpp" alt="" width="56" height="56"><span>C++</span></li><li><img src="https://skillicons.dev/icons?i=py" alt="" width="56" height="56"><span>Python</span></li><li><img src="https://skillicons.dev/icons?i=html" alt="" width="56" height="56"><span>HTML</span></li><li><img src="https://skillicons.dev/icons?i=css" alt="" width="56" height="56"><span>CSS</span></li><li><img src="https://skillicons.dev/icons?i=react" alt="" width="56" height="56"><span>React</span></li><li><img src="https://skillicons.dev/icons?i=mysql" alt="" width="56" height="56"><span>MySQL</span></li><li><img src="https://skillicons.dev/icons?i=postgres" alt="" width="56" height="56"><span>PostgreSQL</span></li><li><img src="https://skillicons.dev/icons?i=vscode" alt="" width="56" height="56"><span>VS Code</span></li><li><img src="https://skillicons.dev/icons?i=git" alt="" width="56" height="56"><span>Git</span></li><li><img src="https://skillicons.dev/icons?i=github" alt="" width="56" height="56"><span>GitHub</span></li><li><img src="https://skillicons.dev/icons?i=docker" alt="" width="56" height="56"><span>Docker</span></li><li><img src="https://skillicons.dev/icons?i=postman" alt="" width="56" height="56"><span>Postman</span></li><li><i class="fa-solid fa-file-excel"></i><span>Excel</span></li><li><img src="https://skillicons.dev/icons?i=gcp" alt="" width="56" height="56"><span>Google Cloud</span></li><li><i class="fa-solid fa-robot"></i><span>AI Tools</span></li></ul></section>
+
+<section id="experience" class="split">
+<div><h2>Experience</h2>
+<h3>Intern, Infosys Springboard Virtual Internship 7.0</h3><p>July 2026 to September 2026</p>
+<ul><li>Selected for Batch 2 and built a full-stack coding and performance-evaluation platform.</li><li>Implemented JWT authentication, role-based access, REST APIs, code execution and automated judging.</li></ul><br>
+<h3>Software Developer Intern, CertNexus, Nagpur</h3><p>May 2026 to July 2026</p>
+<ul><li>Developed and maintained live client web applications.</li><li>Improved application reliability by 25% through bug fixing and accuracy validation before deployment.</li><li>Performed testing and requirement validation.</li></ul></div>
+<img src="assets/home.png" width="750" height="500" alt="Illustration of a developer planning work on a calendar">
+</section>
+
+<section id="projects" class="tint"><h2>Projects</h2>
+<div class="cards"><details class="card project"><summary><img src="assets/codearena.svg" alt="Illustration for CodeArena"><h3>CodeArena</h3><span>Click to read more</span></summary><p><strong>Coding challenge and evaluation platform</strong></p><ul><li>Java, Python, C++ and JavaScript in the Monaco Editor.</li><li>Secure login with user and admin roles.</li><li>Docker sandbox with resource limits.</li><li>Visible and hidden tests, verdicts and leaderboards.</li></ul></details><details class="card project"><summary><img src="assets/phishguard.svg" alt="Illustration for PhishGuard"><h3>PhishGuard</h3><span>Click to read more</span></summary><p><strong>QR and URL phishing detector</strong></p><ul><li>Labels URLs Safe, Suspicious or Phishing using 15 weighted indicators.</li><li>Decodes QR images in the browser with jsQR.</li><li>Node.js, Express, PostgreSQL and Drizzle ORM.</li></ul></details><details class="card project"><summary><img src="assets/flysmart.svg" alt="Illustration for FlySmart"><h3>FlySmart</h3><span>Click to read more</span></summary><p><strong>Comprehensive airline booking system, published in IJTSRD</strong></p><ul><li>Compares and ranks booking sites by price, reviews and service quality.</li><li>Customer module: browse, select, book and pay for flights.</li><li>Admin module: manage flights, customise plans and track performance.</li><li>Includes payment integration, customer support, an AI chatbot and security.</li></ul></details></div>
+<a class="button" href="https://github.com/diya03-n" target="_blank" rel="noopener">View my GitHub</a></section>
+
+<section id="education" class="split timelines">
+<div><h2>Education</h2><ul class="timeline"><li><h3>MCA, CGPA 9.47/10</h3><p class="date">2025 - 2027</p><p><em>Wainganga College of Engineering &amp; Management, Nagpur</em></p></li><li><h3>BCA, CGPA 8.81/10</h3><p class="date">2022 - 2025</p><p><em>G H Raisoni College of Engineering &amp; Management, Nagpur</em></p></li><li><h3>HSC (Class XII), 88.17%</h3><p class="date">2020</p><p><em>Yashoda Public High School, Nagpur</em></p></li></ul></div>
+<div><h2>Research</h2><ul class="timeline"><li><h3>FlySmart Integrated Air Travel Model</h3><p class="date">January 2025</p><p><em>Research publication, IJTSRD</em></p></li><li><h3>Phishing Website Detection &amp; Classification Using Machine Learning</h3><p class="date">2026</p><p><em>Research paper presentation, ICIESM-2026, WCEM Nagpur</em></p></li></ul></div>
+</section>
+
+<section id="activities" class="tint"><h2>My Activities</h2><div class="cards">
+  <div class="card"><a href="assets/activity1.jpg" target="_blank"><img class="photo" src="assets/activity1.jpg" alt="Cloud Community Days 2025" loading="lazy"></a><h3>Cloud Community Days 2025</h3><p>A day at IIM Nagpur with GDG Cloud Nagpur: expert sessions, Google Cloud workshops, live demos and some swag.</p></div>
+  <div class="card"><a href="assets/activity2.jpg" target="_blank"><img class="photo" src="assets/activity2.jpg" alt="Changemakers Conclave 2025" loading="lazy"></a><h3>Changemakers Conclave 2025</h3><p>Honoured to take part in the conclave by Youth Bharti Foundation and IIM Nagpur, celebrating ideas and impact.</p></div>
+  <div class="card"><a href="assets/activity3.jpg" target="_blank"><img class="photo" src="assets/activity3.jpg" alt="Leader representative" loading="lazy"></a><h3>Leader representative</h3><p>Honoured as a leader representative among the forum members.</p></div>
+  <div class="card"><a href="assets/activity4.jpg" target="_blank"><img class="photo" src="assets/activity4.jpg" alt="Miss Fresher 2025, MCA" loading="lazy"></a><h3>Miss Fresher 2025, MCA</h3><p>Honoured as Miss Fresher 2025, and shared the stage with our Guest of Honour.</p></div>
+  <div class="card"><a href="assets/activity5.jpg" target="_blank"><img class="photo" src="assets/activity5.jpg" alt="Agentic Premier League 2026" loading="lazy"></a><h3>Agentic Premier League 2026</h3><p>Received swag from Google Developer Groups Nagpur.</p></div>
+  <div class="card"><a href="assets/activity6.jpg" target="_blank"><img class="photo" src="assets/activity6.jpg" alt="Student Welfare Head" loading="lazy"></a><h3>Student Welfare Head</h3><p>Took on the role in the Student Representative Council (SRC) at WCEM.</p></div>
+</div></section>
+
+<section id="contact" class="split">
+<div><h2>Contact me</h2>
+<ul class="info">
+<li><a href="tel:+918275408597"><i class="fa-solid fa-phone"></i>+91 82754 08597</a></li>
+<li><a href="mailto:diya.mandal2203@gmail.com"><i class="fa-solid fa-envelope"></i>diya.mandal2203@gmail.com</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&query=Nagpur" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i>Nagpur, India</a></li>
+</ul><div class="social"><a href="https://github.com/diya03-n" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://www.linkedin.com/in/diya-mandal-868872257" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="https://x.com/DiyaMandal2203" target="_blank" rel="noopener" aria-label="X" title="X"><i class="fa-brands fa-x-twitter"></i></a></div>
+<img src="assets/work.gif" width="439" height="390" alt="Cartoon of Diya at her laptop"></div>
+<form id="form">
+<label>Name<input name="name" required maxlength="100" autocomplete="name"></label>
+<label>Email<input type="email" name="email" required maxlength="150" autocomplete="email"></label>
+<label>Subject<input name="subject" required maxlength="150"></label>
+<label>Message<textarea name="message" rows="5" required maxlength="2000"></textarea></label>
+<input class="trap" name="_honey" tabindex="-1" autocomplete="off">
+<button class="button">Send message</button>
+<p id="status" role="status"></p>
+</form></section>
+
+<footer><div class="social"><a href="https://github.com/diya03-n" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://www.linkedin.com/in/diya-mandal-868872257" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="https://x.com/DiyaMandal2203" target="_blank" rel="noopener" aria-label="X" title="X"><i class="fa-brands fa-x-twitter"></i></a></div>
+<p>© 2026 Diya Mandal. All Rights Reserved.</p></footer>
+<div class="fab"><button class="button" id="mode" type="button">Colour</button><button class="button" id="top" type="button" aria-label="Back to top">↑</button></div>
+<dialog id="viewer"><img alt=""><p></p><form method="dialog"><button class="button">Close</button></form></dialog>
+<script src="main.js"></script>
+</body>
+</html>
